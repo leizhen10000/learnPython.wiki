@@ -9,4 +9,22 @@
 ## gitignore使用
 有些时候，我们必须把某些工作放到 Git 工作目录中，但又不能commit上，比如.idea/下的文件，每次提交都会有修改。
 
-为解决这个问题，就是通过.gitignore文件让Git自动忽略这些文件。Git已经十分强大，甚至不需要我们自己编写该文件，GitHub中有各种模板，然后根据自己需求，更改一下模板就好了，对应的地址为 https://github.com/github/gitignore
+为解决这个问题，就是通过.gitignore文件让Git自动忽略这些文件。Git已经十分强大，甚至不需要我们自己编写该文件，GitHub中有各种模板，然后根据自己需求，更改一下模板就好了，对应的地址为 https://github.com/github/gitignore .
+
+忽略文件的原则是：
+1. 忽略操作系统自动生成的文件（这个暂时没有接触到）；
+2. 忽略编译生成的中间文件、可执行文件（如java产生的.class文件）；
+3. 忽略带特殊信息的文件（如数据库的配置）。
+
+
+## **Git忽略规则不生效怎么办**
+如果在项目开发的过程中，突然想忽略某个文件，但修改.gitignore后发现并没有成功
+
+原因在于：这些文件已经被纳入了版本管理中，所以修改.gitignore后是无效的
+
+解决方法：把本地的缓存删除（改为track状态），然后再commit
+```
+git rm -r --cached .
+git add .
+git commit -m 'update .gitignore'
+```
