@@ -53,3 +53,12 @@ git rm -r --cached .
 git add .
 git commit -m 'update .gitignore'
 ```
+
+# git 设置别名
+git 中有很多命令使用频率较高，而且经常会输错，这个时候启用别名 Alias就可以起到很好的效果  
+以 git status 为例  
+```git config --global alias.st status```  
+然后就可以查看效果了   
+>git st
+>On branch dev
+>nothing to commit, working tree clean
