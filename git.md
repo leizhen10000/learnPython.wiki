@@ -59,6 +59,6 @@ git 中有很多命令使用频率较高，而且经常会输错，这个时候�
 以 git status 为例  
 ```git config --global alias.st status```  
 然后就可以查看效果了   
->git st
->On branch dev
->nothing to commit, working tree clean
+> git st
+> On branch dev
+> nothing to commit, working tree clean
