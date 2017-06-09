@@ -59,6 +59,15 @@ git 中有很多命令使用频率较高，而且经常会输错，这个时候�
 以 git status 为例  
 ```git config --global alias.st status```  
 然后就可以查看效果了   
-> git st
-> On branch dev
-> nothing to commit, working tree clean
+> git st  
+> On branch dev  
+> nothing to commit, working tree clean  
+
+同时checkout，commit，等命令都可以通过简写来完成  
+```git config --global alias.ch checkout  
+git config --global alias.co commit```
+
+# 配置文件
+配置 Git 的时候，加上 --global配置的是全局参数，对当前计算机所有的Git仓库都适用。  
+如果不加就只针对当前的仓库起作用，每个仓库Git配置文件都放在./git/config文件中。  
+如果配置不想在用了，就通过```git config --unset alias.co```
