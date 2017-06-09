@@ -21,10 +21,29 @@
 test/
 - 若test下有test1、test2且不track test3
 test/test1
+
 test/test2
+
 !test/test3
 
+#### Git 中文件忽略形式
+1. 共享式忽略
 
+新建 .gitignore 文件，房子啊工程目录任意位置均可。.gitignore 文件可以忽略自己，同时忽略的内容*只针对未跟踪文件有效*，对已经加入版本库的文件无效。
+
+2. 独享式忽略
+
+针对具体版本库：.git/info/exclude 针对本地全局 git config --global core.exclude ~/.gitignore
+
+
+#### 忽略的语法规则(类似于正则)
+(#) 表示注释
+
+(*) 表示任意多个字符
+
+(?) 表示一个字符
+
+([abc]) 代表可选字符范围
 
 
 ## **Git忽略规则不生效怎么办**
