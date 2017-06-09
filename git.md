@@ -20,9 +20,9 @@
 - 若test文件下所有内容：
 test/
 - 若test下有test1、test2且不track test3   
-    test/test1
-    test/test2
-    !test/test3
+    test/test1  
+    test/test2  
+    !test/test3  
 
 #### Git 中文件忽略形式
 1. 共享式忽略
