@@ -25,12 +25,10 @@ test/
     !test/test3  
 
 #### Git 中文件忽略形式
-1. 共享式忽略
-
+1. 共享式忽略  
 新建 .gitignore 文件，房子啊工程目录任意位置均可。.gitignore 文件可以忽略自己，同时忽略的内容*只针对未跟踪文件有效*，对已经加入版本库的文件无效。
 
-2. 独享式忽略
-
+2. 独享式忽略  
 针对具体版本库：.git/info/exclude 针对本地全局 git config --global core.exclude ~/.gitignore
 
 
