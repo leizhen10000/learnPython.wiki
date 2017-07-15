@@ -37,7 +37,7 @@
 ### git log -5  
 ### git log --stat                                         
     显示提交日志及相关变动文件  
-### #git log -p -m  
+### git log -p -m  
 ### git show dfb02e6e4f2f7b573337763e5c0013802e392818       
     显示某个提交的详细内容  
 ### git show dfb02                                          
