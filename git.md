@@ -1,3 +1,37 @@
+# git 使用
+git 是现在比较流行的版本控制工具。跟传统的 CVS、Subversion 一类的集中式版本控制工具不同，它不需要服务器段软件，就可以做版本控制，换句话说就是处处皆仓库，你可以断开网络独立对对应分支做操作。同时git拥有合并追踪（merge tracing）能力。
+
+## 主要使用过程
+__git 日常使用的精髓: “一提交，二拉取，三推送”commit pull and push__
+### 检出仓库
+执行如下命令可以创建一个本地仓库的克隆版本：  
+> git clone /path/to/repository
+如果是远程的服务器仓库，你的命令就是ssh地址或者https地址：  
+> git clone username@host:/path/to/repository
+
+### 工作流
+操作上面的 clone 之后，就有了本地仓库，本地仓库由 git 维护的三棵“树”组成。  
+第一个是你的<font color=red>工作目录</font>，它持有实际文件；第二个是<font color=red>暂存区(Index)</font>，它像是一个缓存区域，临时保存你的改动；最后是<font color=red>HEAD</font>，它指向你最后一次提交的结果。
+![git 工作流](http://rogerdudler.github.io/git-guide/img/trees.png)
+
+### 添加和提交
+你可以提出更改（把他们添加到暂存区），使用如下命令：
+> git add <filename>
+> git add *
+这是 git 基本工作流程的第一步；  
+使用如下命令以提交实际改动：
+> git commit -m "代码提交信息"
+现在，你的改动已经提交到了 HEAD，但是还没有到你的远程仓库。
+
+### 推送改动
+执行如下命令，将当前所有改动提交到远程仓库：
+> git push origin master
+
+### 处理分支
+上面的三个流程都是正常情况下进行的操作，实际上，日常工作中，经常会碰到处理冲突和合并分支的情况
+
+
+## 
 # gitignore 的使用方法
 
 ## .gitignore 文件的创建
@@ -75,3 +109,5 @@ git config --global alias.co commit
 ```
 git config --unset alias.co
 ```
+
+本文参考至 维基百科 git，[git简明教程](http://rogerdudler.github.io/git-guide/index.zh.html)
