@@ -6,6 +6,7 @@ __git 日常使用的精髓: “一提交，二拉取，三推送”commit pull 
 ### 检出仓库
 执行如下命令可以创建一个本地仓库的克隆版本：  
 > git clone /path/to/repository  
+
 如果是远程的服务器仓库，你的命令就是ssh地址或者https地址：   
 > git clone username@host:/path/to/repository  
 
@@ -18,9 +19,11 @@ __git 日常使用的精髓: “一提交，二拉取，三推送”commit pull 
 你可以提出更改（把他们添加到暂存区），使用如下命令：  
 > git add <filename>  
 > git add *  
+
 这是 git 基本工作流程的第一步；    
 使用如下命令以提交实际改动：  
 > git commit -m "代码提交信息"  
+
 现在，你的改动已经提交到了 HEAD，但是还没有到你的远程仓库。
 
 ### 推送改动
@@ -33,8 +36,10 @@ __git 日常使用的精髓: “一提交，二拉取，三推送”commit pull 
 ### 分支
 通过下面命令创建分支：  
 > git checkout -b feature_x  
+
 然后可以通过下面命令切换到主分支：  
 > git checkout master  
+
 注意：在切换分支前，必须要验证本地修改  ```git status```  
 
 ### 合并分支  
